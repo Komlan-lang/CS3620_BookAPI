@@ -31,4 +31,4 @@ Start the Django server with `python manage.py runserver`, then click a link bel
 4. Open an API endpoint above in your browser.
 
 ## Author
-Created for CS3620 at Weber State University.
+Komlan
